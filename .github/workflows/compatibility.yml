@@ -4,7 +4,7 @@ name: Compatibility
 # a tree that works, which only changes when the constraints do.
 on:
   push:
-    tags: ['[0-9]+.[0-9]+.[0-9]+']
+    tags: ['v*']
   workflow_dispatch:
 
 jobs:
