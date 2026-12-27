@@ -18,11 +18,6 @@
   "extra": {
     "liberu": {
       "name": "payment-stripe"
-    },
-    "laravel": {
-      "providers": [
-        "Liberu\\Payment\\Stripe\\StripePaymentServiceProvider"
-      ]
     }
   },
   "require-dev": {
