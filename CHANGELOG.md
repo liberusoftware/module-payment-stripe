@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 2.0.0
 - Breaking: the service provider is no longer registered through Laravel package discovery. Hosts register it through the module manager from `module.json`, or explicitly.
 - The manifest no longer lists a CustomerSession feature, which the adapter does not implement.
 - The package registers through the module manager only, not Laravel package discovery.
